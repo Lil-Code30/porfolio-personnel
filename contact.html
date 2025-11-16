@@ -1,0 +1,215 @@
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./css/style.css" />
+    <script
+      src="https://kit.fontawesome.com/0fd512a673.js"
+      crossorigin="anonymous"
+    ></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <title>Contact | Portfolio Personnel</title>
+  </head>
+  <body>
+    <header>
+      <div id="logo">
+        <a href="index.html"
+          ><img src="./images/main-logo.png" alt="A&L DEV Logo" id="main-logo"
+        /></a>
+      </div>
+      <nav class="navbar">
+        <ul>
+          <li>
+            <a href="index.html" class="nav-link"
+              ><i class="fa-solid fa-house"></i><span>Accueil</span>
+            </a>
+          </li>
+          <li>
+            <a href="skills.html" class="nav-link">
+              <i class="fa-solid fa-handshake"></i><span>Compétences</span></a
+            >
+          </li>
+          <li>
+            <a href="projects.html" class="nav-link"
+              ><i class="fa-solid fa-laptop-code"></i> <span>Projets</span></a
+            >
+          </li>
+          <li>
+            <a href="#" class="nav-link active"
+              ><i class="fa-solid fa-address-book"></i> <span>Contact</span></a
+            >
+          </li>
+        </ul>
+      </nav>
+    </header>
+    <main id="contact-main-box">
+      <!-- Contact code here -->
+      <section id="contact-infos-box">
+        <div id="contact-infos">
+          <div>
+            <h3><i class="fa-solid fa-location-dot"></i> Adresse</h3>
+            <p>
+              UQAR Lévis campus, 3000, rue de l'Université, Lévis, QC G6V 4Z3
+            </p>
+          </div>
+          <div>
+            <h3><i class="fa-solid fa-phone"></i> Téléphone</h3>
+            <p>+1 418-555-1234</p>
+          </div>
+          <div>
+            <h3><i class="fa-solid fa-envelope"></i> Email</h3>
+            <p>infos@aldev.ca</p>
+          </div>
+        </div>
+        <div id="contact-map">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d5463.137773234152!2d-71.16468068844573!3d46.79309874367897!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4cb895038c164e8b%3A0x505be17730e4718b!2sUQAR%20L%C3%A9vis%20campus!5e0!3m2!1sen!2sca!4v1760652737962!5m2!1sen!2sca"
+            width="600"
+            height="450"
+            style="border: 0"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+          ></iframe>
+        </div>
+      </section>
+      <section id="contact-form-box">
+        <form action="" id="contact-form">
+          <h2>Contactez-nous</h2>
+          <div class="input-box">
+            <label class="input-label" for="name">Nom:</label>
+            <input
+              type="text"
+              id="name"
+              name="name"
+              class="form-control"
+              required
+            />
+          </div>
+          <div class="input-box">
+            <label class="input-label" for="prenom">Prénom:</label>
+            <input
+              type="text"
+              id="prenom"
+              name="prenom"
+              class="form-control"
+              required
+            />
+          </div>
+          <div class="input-box">
+            <label class="input-label">Genre:</label>
+            <div class="gender-box">
+              <label>
+                <input type="radio" name="genre" value="homme" id="homme" />
+                <span>Homme</span></label
+              >
+              <label>
+                <input
+                  type="radio"
+                  name="genre"
+                  value="femme"
+                  id="femme"
+                /><span>Femme</span></label
+              >
+            </div>
+          </div>
+          <div class="input-box">
+            <label for="fonction" class="input-label">Fonction:</label>
+            <select name="fonction" id="fonction">
+              <option value="fullstack">Full Stack Developer</option>
+              <option value="frontend">Front End Developer</option>
+              <option value="backend">Back End Developer</option>
+              <option value="uxui">Designer UX/UI</option>
+              <option value="projectmanager">Project Manager</option>
+              <option value="datascientist">Data Scientist</option>
+              <option value="devops">DevOps Engineer</option>
+            </select>
+          </div>
+          <div class="input-box">
+            <label for="email" class="input-label">Email:</label>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              class="form-control"
+              required
+            />
+          </div>
+          <div class="input-box">
+            <label class="input-label" for="message">Message:</label>
+            <textarea id="message" name="message" rows="5" required>
+votre message ici</textarea
+            >
+          </div>
+          <div>
+            <button type="submit" id="submit-btn">Envoyer</button>
+          </div>
+        </form>
+      </section>
+    </main>
+    <footer>
+      <section class="footer-top">
+        <div id="newsletter-box">
+          <h2 class="title-secondary">
+            <i class="fa-solid fa-newspaper"></i>Newsletter
+          </h2>
+          <form action="" id="newsletter-form">
+            <div>
+              <i class="fa-solid fa-envelope"></i>
+              <input type="email" placeholder="Entrez votre email" />
+            </div>
+            <button type="submit" class="newletter-btn">S'abonner</button>
+          </form>
+        </div>
+        <div id="social-icons-box">
+          <a
+            title="Facebook"
+            class="social-icons facebook"
+            href="https://fr-ca.facebook.com/"
+            target="_blank"
+            ><i class="fa-brands fa-square-facebook"></i
+          ></a>
+          <a
+            title="Twitter"
+            class="social-icons twitter"
+            href="https://x.com/"
+            target="_blank"
+            ><i class="fa-brands fa-facebook"></i
+          ></a>
+          <a
+            title="Youtube"
+            class="social-icons youtube"
+            href="https://www.youtube.com/"
+            target="_blank"
+            ><i class="fa-brands fa-youtube"></i
+          ></a>
+        </div>
+      </section>
+      <div class="footer-bottom">
+        <p class="text-para">A&L DEV &copy; All Rights Reserved 2025</p>
+      </div>
+    </footer>
+    <script>
+      document
+        .getElementById("contact-form")
+        .addEventListener("submit", function (e) {
+          e.preventDefault();
+          alert("Merci pour votre message! Nous vous contacterons bientôt.");
+          this.reset();
+        });
+
+      document
+        .getElementById("newsletter-form")
+        .addEventListener("submit", function (e) {
+          e.preventDefault();
+          alert("Merci pour votre abonnement à la newsletter!");
+          this.reset();
+        });
+    </script>
+  </body>
+</html>
